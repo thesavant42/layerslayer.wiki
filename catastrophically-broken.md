@@ -13,7 +13,7 @@
     -  because the buffer is the wrong size, they fully decompress,
 -  In short; they do NONE of the clever time saving hacks that this repository was designed to do.
 
-
+- I first noticed the problem was the most obvious at around this commit: [problem recognized](https://github.com/thesavant42/layerslayer/commit/4aeea3c0369e61946484d80eb2355a3d86e29f03.diff)
 
 - The first commit to sucessfully introduce layer peeking via file STREAMING is at this commit: [GitHub link to commit:](https://github.com/thesavant42/layerslayer/commit/9098b5be09e1215ff4deb107ace89205bbb90fb6)
     - Here is a diff link for you if that's easier. [diff](https://github.com/thesavant42/layerslayer/commit/9098b5be09e1215ff4deb107ace89205bbb90fb6.diff)
